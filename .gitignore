@@ -1,0 +1,6 @@
+results/
+report/
+extensions.csv
+findings.csv
+summary.json
+.DS_Store
