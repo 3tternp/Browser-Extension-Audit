@@ -99,13 +99,6 @@ From [Cleafy: WalletLink, a malicious browser extension adapted for fraud operat
 
 Cleafy writes one domain as `I5m[.]org`. Domain names are not case-sensitive, so this is `i5m.org`; if Cleafy meant a lowercase L (`l5m.org`), add it yourself.
 
-## Tests
-
-```powershell
-pwsh ./tests/run-tests.ps1
-```
-
-19 offline tests with harmless fixtures (JSON and text only, no malware) for Linux, Windows and macOS layouts, logs and reports. CI runs them on Windows PowerShell 5.1 and PowerShell 7 on Windows, Linux and macOS, plus a live read-only run on each runner.
 
 ## License
 
