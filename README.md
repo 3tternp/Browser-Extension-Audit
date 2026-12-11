@@ -44,7 +44,6 @@ powershell -ExecutionPolicy Bypass -File .\Browser-Extension-Audit.ps1 -OutDir C
 
 # Show every extension, not only flagged ones; ignore your approved extensions
 powershell -ExecutionPolicy Bypass -File .\Browser-Extension-Audit.ps1 -ShowAll -AllowList .\approved.txt
-<img width="1905" height="485" alt="image" src="https://github.com/user-attachments/assets/92c30176-ab57-4c41-a5f2-6eed4ce9a65c" />
 
 # Linux or macOS (PowerShell 7)
 sudo pwsh ./Browser-Extension-Audit.ps1 -OutDir ./report
@@ -55,6 +54,7 @@ pwsh ./Browser-Extension-Audit.ps1 -LogPath ./export/proxy ./export/dns.log.1.gz
 # Audit a mounted disk image or collected copy of a Windows drive
 pwsh ./Browser-Extension-Audit.ps1 -RootPath /mnt/evidence/C -Platform Windows
 ```
+<img width="1905" height="485" alt="image" src="https://github.com/user-attachments/assets/4d492724-6bc3-4584-8a19-8e376bb3377d" />
 
 | Parameter | Meaning |
 |---|---|
