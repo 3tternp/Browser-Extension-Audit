@@ -44,6 +44,7 @@ powershell -ExecutionPolicy Bypass -File .\Browser-Extension-Audit.ps1 -OutDir C
 
 # Show every extension, not only flagged ones; ignore your approved extensions
 powershell -ExecutionPolicy Bypass -File .\Browser-Extension-Audit.ps1 -ShowAll -AllowList .\approved.txt
+<img width="1905" height="485" alt="image" src="https://github.com/user-attachments/assets/92c30176-ab57-4c41-a5f2-6eed4ce9a65c" />
 
 # Linux or macOS (PowerShell 7)
 sudo pwsh ./Browser-Extension-Audit.ps1 -OutDir ./report
